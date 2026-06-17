@@ -1,0 +1,83 @@
+[
+  {
+    "journal": "cbm",
+    "papers": 15,
+    "ok": 15,
+    "recovered": 2,
+    "new_results": 57,
+    "cost_usd": 1.242,
+    "avg_lat_s": 100.0
+  },
+  {
+    "journal": "ccc",
+    "papers": 8,
+    "ok": 8,
+    "recovered": 3,
+    "new_results": 54,
+    "cost_usd": 1.102,
+    "avg_lat_s": 170.2
+  },
+  {
+    "journal": "ccr",
+    "papers": 24,
+    "ok": 24,
+    "recovered": 1,
+    "new_results": 3,
+    "cost_usd": 1.69,
+    "avg_lat_s": 76.1
+  },
+  {
+    "journal": "es",
+    "papers": 18,
+    "ok": 18,
+    "recovered": 2,
+    "new_results": 9,
+    "cost_usd": 1.142,
+    "avg_lat_s": 81.1
+  },
+  {
+    "journal": "jbe",
+    "papers": 10,
+    "ok": 10,
+    "recovered": 1,
+    "new_results": 60,
+    "cost_usd": 0.781,
+    "avg_lat_s": 107.5
+  },
+  {
+    "journal": "jcp",
+    "papers": 16,
+    "ok": 16,
+    "recovered": 1,
+    "new_results": 10,
+    "cost_usd": 0.964,
+    "avg_lat_s": 76.1
+  },
+  {
+    "journal": "jmce",
+    "papers": 20,
+    "ok": 20,
+    "recovered": 4,
+    "new_results": 64,
+    "cost_usd": 1.709,
+    "avg_lat_s": 89.0
+  },
+  {
+    "journal": "mcr",
+    "papers": 7,
+    "ok": 7,
+    "recovered": 0,
+    "new_results": 0,
+    "cost_usd": 0.623,
+    "avg_lat_s": 114.6
+  },
+  {
+    "journal": "md",
+    "papers": 23,
+    "ok": 23,
+    "recovered": 3,
+    "new_results": 33,
+    "cost_usd": 1.837,
+    "avg_lat_s": 82.0
+  }
+]

@@ -1,0 +1,5601 @@
+{
+  "model": "gpt-5.4 (text-only mode)",
+  "n_papers": 20,
+  "global": {
+    "n_gold": 655,
+    "n_pred": 503,
+    "n_matched": 500,
+    "recall": 0.7634,
+    "precision": 0.994,
+    "exact_match_01_rate": 1.0,
+    "near_match_1_rate": 1.0,
+    "near_match_5pct_rate": 1.0,
+    "mae_mpa": 0.0,
+    "rmse_mpa": 0.004,
+    "r2": 1.0
+  },
+  "per_paper": {
+    "CBM0008": {
+      "n_gold": 112,
+      "n_pred": 112,
+      "n_matched": 112,
+      "n_gold_only": 0,
+      "n_pred_only": 0,
+      "exact_match_01": 112,
+      "near_match_1": 112,
+      "near_match_5pct": 112,
+      "recall": 1.0,
+      "precision": 1.0,
+      "mae_mpa": 0.0,
+      "rmse_mpa": 0.0,
+      "r2": 1.0
+    },
+    "CBM0018": {
+      "n_gold": 18,
+      "n_pred": 18,
+      "n_matched": 18,
+      "n_gold_only": 0,
+      "n_pred_only": 0,
+      "exact_match_01": 18,
+      "near_match_1": 18,
+      "near_match_5pct": 18,
+      "recall": 1.0,
+      "precision": 1.0,
+      "mae_mpa": 0.0,
+      "rmse_mpa": 0.0,
+      "r2": 1.0
+    },
+    "CBM0038": {
+      "n_gold": 27,
+      "n_pred": 27,
+      "n_matched": 27,
+      "n_gold_only": 0,
+      "n_pred_only": 0,
+      "exact_match_01": 27,
+      "near_match_1": 27,
+      "near_match_5pct": 27,
+      "recall": 1.0,
+      "precision": 1.0,
+      "mae_mpa": 0.0,
+      "rmse_mpa": 0.0,
+      "r2": 1.0
+    },
+    "CBM0047": {
+      "n_gold": 6,
+      "n_pred": 6,
+      "n_matched": 6,
+      "n_gold_only": 0,
+      "n_pred_only": 0,
+      "exact_match_01": 6,
+      "near_match_1": 6,
+      "near_match_5pct": 6,
+      "recall": 1.0,
+      "precision": 1.0,
+      "mae_mpa": 0.0,
+      "rmse_mpa": 0.0,
+      "r2": 1.0
+    },
+    "CBM0048": {
+      "n_gold": 51,
+      "n_pred": 51,
+      "n_matched": 51,
+      "n_gold_only": 0,
+      "n_pred_only": 0,
+      "exact_match_01": 51,
+      "near_match_1": 51,
+      "near_match_5pct": 51,
+      "recall": 1.0,
+      "precision": 1.0,
+      "mae_mpa": 0.0,
+      "rmse_mpa": 0.0,
+      "r2": 1.0
+    },
+    "CBM0050": {
+      "n_gold": 8,
+      "n_pred": 8,
+      "n_matched": 8,
+      "n_gold_only": 0,
+      "n_pred_only": 0,
+      "exact_match_01": 8,
+      "near_match_1": 8,
+      "near_match_5pct": 8,
+      "recall": 1.0,
+      "precision": 1.0,
+      "mae_mpa": 0.0,
+      "rmse_mpa": 0.0,
+      "r2": 1.0
+    },
+    "CBM0052": {
+      "n_gold": 20,
+      "n_pred": 22,
+      "n_matched": 20,
+      "n_gold_only": 0,
+      "n_pred_only": 2,
+      "exact_match_01": 20,
+      "near_match_1": 20,
+      "near_match_5pct": 20,
+      "recall": 1.0,
+      "precision": 0.9091,
+      "mae_mpa": 0.0,
+      "rmse_mpa": 0.0,
+      "r2": 1.0
+    },
+    "CBM0053": {
+      "n_gold": 16,
+      "n_pred": 16,
+      "n_matched": 16,
+      "n_gold_only": 0,
+      "n_pred_only": 0,
+      "exact_match_01": 16,
+      "near_match_1": 16,
+      "near_match_5pct": 16,
+      "recall": 1.0,
+      "precision": 1.0,
+      "mae_mpa": 0.0,
+      "rmse_mpa": 0.0,
+      "r2": 1.0
+    },
+    "CBM0057": {
+      "n_gold": 22,
+      "n_pred": 0,
+      "n_matched": 0,
+      "n_gold_only": 22,
+      "n_pred_only": 0,
+      "exact_match_01": 0,
+      "near_match_1": 0,
+      "near_match_5pct": 0,
+      "recall": 0.0,
+      "precision": null,
+      "mae_mpa": null,
+      "rmse_mpa": null,
+      "r2": null
+    },
+    "CBM0083": {
+      "n_gold": 70,
+      "n_pred": 2,
+      "n_matched": 0,
+      "n_gold_only": 70,
+      "n_pred_only": 2,
+      "exact_match_01": 0,
+      "near_match_1": 0,
+      "near_match_5pct": 0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "mae_mpa": null,
+      "rmse_mpa": null,
+      "r2": null
+    },
+    "CBM0085": {
+      "n_gold": 32,
+      "n_pred": 32,
+      "n_matched": 32,
+      "n_gold_only": 0,
+      "n_pred_only": 0,
+      "exact_match_01": 32,
+      "near_match_1": 32,
+      "near_match_5pct": 32,
+      "recall": 1.0,
+      "precision": 1.0,
+      "mae_mpa": 0.0,
+      "rmse_mpa": 0.0,
+      "r2": 1.0
+    },
+    "CBM0098": {
+      "n_gold": 91,
+      "n_pred": 91,
+      "n_matched": 91,
+      "n_gold_only": 0,
+      "n_pred_only": 0,
+      "exact_match_01": 91,
+      "near_match_1": 91,
+      "near_match_5pct": 91,
+      "recall": 1.0,
+      "precision": 1.0,
+      "mae_mpa": 0.0,
+      "rmse_mpa": 0.0,
+      "r2": 1.0
+    },
+    "CBM0099": {
+      "n_gold": 21,
+      "n_pred": 21,
+      "n_matched": 21,
+      "n_gold_only": 0,
+      "n_pred_only": 0,
+      "exact_match_01": 21,
+      "near_match_1": 21,
+      "near_match_5pct": 21,
+      "recall": 1.0,
+      "precision": 1.0,
+      "mae_mpa": 0.0,
+      "rmse_mpa": 0.0,
+      "r2": 1.0
+    },
+    "CBM0129": {
+      "n_gold": 3,
+      "n_pred": 3,
+      "n_matched": 3,
+      "n_gold_only": 0,
+      "n_pred_only": 0,
+      "exact_match_01": 3,
+      "near_match_1": 3,
+      "near_match_5pct": 3,
+      "recall": 1.0,
+      "precision": 1.0,
+      "mae_mpa": 0.0,
+      "rmse_mpa": 0.0,
+      "r2": 1.0
+    },
+    "CBM0131": {
+      "n_gold": 64,
+      "n_pred": 64,
+      "n_matched": 64,
+      "n_gold_only": 0,
+      "n_pred_only": 0,
+      "exact_match_01": 64,
+      "near_match_1": 64,
+      "near_match_5pct": 64,
+      "recall": 1.0,
+      "precision": 1.0,
+      "mae_mpa": 0.0,
+      "rmse_mpa": 0.0,
+      "r2": 1.0
+    },
+    "CBM0134": {
+      "n_gold": 16,
+      "n_pred": 0,
+      "n_matched": 0,
+      "n_gold_only": 16,
+      "n_pred_only": 0,
+      "exact_match_01": 0,
+      "near_match_1": 0,
+      "near_match_5pct": 0,
+      "recall": 0.0,
+      "precision": null,
+      "mae_mpa": null,
+      "rmse_mpa": null,
+      "r2": null
+    },
+    "CBM0140": {
+      "n_gold": 18,
+      "n_pred": 0,
+      "n_matched": 0,
+      "n_gold_only": 18,
+      "n_pred_only": 0,
+      "exact_match_01": 0,
+      "near_match_1": 0,
+      "near_match_5pct": 0,
+      "recall": 0.0,
+      "precision": null,
+      "mae_mpa": null,
+      "rmse_mpa": null,
+      "r2": null
+    },
+    "CBM0148": {
+      "n_gold": 24,
+      "n_pred": 24,
+      "n_matched": 24,
+      "n_gold_only": 0,
+      "n_pred_only": 0,
+      "exact_match_01": 24,
+      "near_match_1": 24,
+      "near_match_5pct": 24,
+      "recall": 1.0,
+      "precision": 1.0,
+      "mae_mpa": 0.0,
+      "rmse_mpa": 0.0,
+      "r2": 1.0
+    },
+    "CBM0177": {
+      "n_gold": 20,
+      "n_pred": 2,
+      "n_matched": 3,
+      "n_gold_only": 17,
+      "n_pred_only": 0,
+      "exact_match_01": 3,
+      "near_match_1": 3,
+      "near_match_5pct": 3,
+      "recall": 0.15,
+      "precision": 1.5,
+      "mae_mpa": 0.033,
+      "rmse_mpa": 0.058,
+      "r2": 1.0
+    },
+    "CBM0192": {
+      "n_gold": 16,
+      "n_pred": 4,
+      "n_matched": 4,
+      "n_gold_only": 12,
+      "n_pred_only": 0,
+      "exact_match_01": 4,
+      "near_match_1": 4,
+      "near_match_5pct": 4,
+      "recall": 0.25,
+      "precision": 1.0,
+      "mae_mpa": 0.0,
+      "rmse_mpa": 0.0,
+      "r2": 1.0
+    }
+  },
+  "pairs": {
+    "CBM0008": [
+      {
+        "mixture_original_id": "M2012",
+        "age_days": 1.0,
+        "gold": 3.4,
+        "pred": 3.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2012",
+        "age_days": 4.0,
+        "gold": 14.4,
+        "pred": 14.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2012",
+        "age_days": 7.0,
+        "gold": 13.1,
+        "pred": 13.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2012",
+        "age_days": 14.0,
+        "gold": 15.5,
+        "pred": 15.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2012",
+        "age_days": 28.0,
+        "gold": 14.3,
+        "pred": 14.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2012",
+        "age_days": 90.0,
+        "gold": 16.0,
+        "pred": 16.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2012",
+        "age_days": 180.0,
+        "gold": 12.7,
+        "pred": 12.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2090",
+        "age_days": 1.0,
+        "gold": 3.2,
+        "pred": 3.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2090",
+        "age_days": 4.0,
+        "gold": 6.0,
+        "pred": 6.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2090",
+        "age_days": 7.0,
+        "gold": 8.0,
+        "pred": 8.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2090",
+        "age_days": 14.0,
+        "gold": 8.0,
+        "pred": 8.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2090",
+        "age_days": 28.0,
+        "gold": 6.4,
+        "pred": 6.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2090",
+        "age_days": 90.0,
+        "gold": 5.6,
+        "pred": 5.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2090",
+        "age_days": 180.0,
+        "gold": 6.0,
+        "pred": 6.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2060",
+        "age_days": 1.0,
+        "gold": 0.4,
+        "pred": 0.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2060",
+        "age_days": 4.0,
+        "gold": 1.5,
+        "pred": 1.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2060",
+        "age_days": 7.0,
+        "gold": 1.7,
+        "pred": 1.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2060",
+        "age_days": 14.0,
+        "gold": 1.5,
+        "pred": 1.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2060",
+        "age_days": 28.0,
+        "gold": 1.3,
+        "pred": 1.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2060",
+        "age_days": 90.0,
+        "gold": 1.3,
+        "pred": 1.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2060",
+        "age_days": 180.0,
+        "gold": 1.5,
+        "pred": 1.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7512",
+        "age_days": 1.0,
+        "gold": 14.5,
+        "pred": 14.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7512",
+        "age_days": 4.0,
+        "gold": 13.3,
+        "pred": 13.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7512",
+        "age_days": 7.0,
+        "gold": 11.0,
+        "pred": 11.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7512",
+        "age_days": 14.0,
+        "gold": 12.5,
+        "pred": 12.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7512",
+        "age_days": 28.0,
+        "gold": 11.0,
+        "pred": 11.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7512",
+        "age_days": 90.0,
+        "gold": 13.2,
+        "pred": 13.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7512",
+        "age_days": 180.0,
+        "gold": 11.0,
+        "pred": 11.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7590",
+        "age_days": 1.0,
+        "gold": 5.6,
+        "pred": 5.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7590",
+        "age_days": 4.0,
+        "gold": 4.3,
+        "pred": 4.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7590",
+        "age_days": 7.0,
+        "gold": 5.0,
+        "pred": 5.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7590",
+        "age_days": 14.0,
+        "gold": 4.6,
+        "pred": 4.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7590",
+        "age_days": 28.0,
+        "gold": 5.0,
+        "pred": 5.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7590",
+        "age_days": 90.0,
+        "gold": 6.7,
+        "pred": 6.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7590",
+        "age_days": 180.0,
+        "gold": 4.5,
+        "pred": 4.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7560",
+        "age_days": 1.0,
+        "gold": 1.5,
+        "pred": 1.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7560",
+        "age_days": 4.0,
+        "gold": 1.7,
+        "pred": 1.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7560",
+        "age_days": 7.0,
+        "gold": 1.9,
+        "pred": 1.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7560",
+        "age_days": 14.0,
+        "gold": 2.0,
+        "pred": 2.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7560",
+        "age_days": 28.0,
+        "gold": 1.5,
+        "pred": 1.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7560",
+        "age_days": 90.0,
+        "gold": 1.4,
+        "pred": 1.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7560",
+        "age_days": 180.0,
+        "gold": 1.9,
+        "pred": 1.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7590",
+        "age_days": 1.0,
+        "gold": 4.6,
+        "pred": 4.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7590",
+        "age_days": 4.0,
+        "gold": 8.2,
+        "pred": 8.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7590",
+        "age_days": 7.0,
+        "gold": 6.7,
+        "pred": 6.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7590",
+        "age_days": 14.0,
+        "gold": 6.9,
+        "pred": 6.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7590",
+        "age_days": 28.0,
+        "gold": 4.1,
+        "pred": 4.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7590",
+        "age_days": 90.0,
+        "gold": 7.3,
+        "pred": 7.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7590",
+        "age_days": 180.0,
+        "gold": 5.7,
+        "pred": 5.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7560",
+        "age_days": 1.0,
+        "gold": 3.0,
+        "pred": 3.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7560",
+        "age_days": 4.0,
+        "gold": 2.5,
+        "pred": 2.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7560",
+        "age_days": 7.0,
+        "gold": 1.7,
+        "pred": 1.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7560",
+        "age_days": 14.0,
+        "gold": 2.3,
+        "pred": 2.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7560",
+        "age_days": 28.0,
+        "gold": 2.3,
+        "pred": 2.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7560",
+        "age_days": 90.0,
+        "gold": 2.0,
+        "pred": 2.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7560",
+        "age_days": 180.0,
+        "gold": 2.2,
+        "pred": 2.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2012B",
+        "age_days": 1.0,
+        "gold": 3.7,
+        "pred": 3.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2012B",
+        "age_days": 4.0,
+        "gold": 7.1,
+        "pred": 7.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2012B",
+        "age_days": 7.0,
+        "gold": 5.6,
+        "pred": 5.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2012B",
+        "age_days": 14.0,
+        "gold": 7.6,
+        "pred": 7.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2012B",
+        "age_days": 28.0,
+        "gold": 7.2,
+        "pred": 7.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2012B",
+        "age_days": 90.0,
+        "gold": 6.8,
+        "pred": 6.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2012B",
+        "age_days": 180.0,
+        "gold": 7.3,
+        "pred": 7.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2090B",
+        "age_days": 1.0,
+        "gold": 1.7,
+        "pred": 1.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2090B",
+        "age_days": 4.0,
+        "gold": 2.5,
+        "pred": 2.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2090B",
+        "age_days": 7.0,
+        "gold": 1.9,
+        "pred": 1.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2090B",
+        "age_days": 14.0,
+        "gold": 1.9,
+        "pred": 1.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2090B",
+        "age_days": 28.0,
+        "gold": 1.9,
+        "pred": 1.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2090B",
+        "age_days": 90.0,
+        "gold": 2.1,
+        "pred": 2.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2090B",
+        "age_days": 180.0,
+        "gold": 2.5,
+        "pred": 2.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7512B",
+        "age_days": 1.0,
+        "gold": 13.2,
+        "pred": 13.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7512B",
+        "age_days": 4.0,
+        "gold": 13.8,
+        "pred": 13.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7512B",
+        "age_days": 7.0,
+        "gold": 16.2,
+        "pred": 16.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7512B",
+        "age_days": 14.0,
+        "gold": 16.8,
+        "pred": 16.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7512B",
+        "age_days": 28.0,
+        "gold": 14.6,
+        "pred": 14.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7512B",
+        "age_days": 90.0,
+        "gold": 14.9,
+        "pred": 14.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7512B",
+        "age_days": 180.0,
+        "gold": 11.8,
+        "pred": 11.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7590B",
+        "age_days": 1.0,
+        "gold": 2.7,
+        "pred": 2.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7590B",
+        "age_days": 4.0,
+        "gold": 2.5,
+        "pred": 2.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7590B",
+        "age_days": 7.0,
+        "gold": 2.3,
+        "pred": 2.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7590B",
+        "age_days": 14.0,
+        "gold": 2.7,
+        "pred": 2.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7590B",
+        "age_days": 28.0,
+        "gold": 2.9,
+        "pred": 2.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7590B",
+        "age_days": 90.0,
+        "gold": 2.9,
+        "pred": 2.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7590B",
+        "age_days": 180.0,
+        "gold": 2.5,
+        "pred": 2.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7560B",
+        "age_days": 1.0,
+        "gold": 1.8,
+        "pred": 1.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7560B",
+        "age_days": 4.0,
+        "gold": 2.0,
+        "pred": 2.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7560B",
+        "age_days": 7.0,
+        "gold": 1.8,
+        "pred": 1.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7560B",
+        "age_days": 14.0,
+        "gold": 1.6,
+        "pred": 1.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7560B",
+        "age_days": 28.0,
+        "gold": 1.8,
+        "pred": 1.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7560B",
+        "age_days": 90.0,
+        "gold": 2.3,
+        "pred": 2.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7560B",
+        "age_days": 180.0,
+        "gold": 1.7,
+        "pred": 1.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7512B",
+        "age_days": 1.0,
+        "gold": 13.4,
+        "pred": 13.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7512B",
+        "age_days": 4.0,
+        "gold": 12.1,
+        "pred": 12.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7512B",
+        "age_days": 7.0,
+        "gold": 14.5,
+        "pred": 14.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7512B",
+        "age_days": 14.0,
+        "gold": 18.1,
+        "pred": 18.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7512B",
+        "age_days": 28.0,
+        "gold": 14.1,
+        "pred": 14.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7512B",
+        "age_days": 90.0,
+        "gold": 15.5,
+        "pred": 15.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7512B",
+        "age_days": 180.0,
+        "gold": 10.8,
+        "pred": 10.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7590B",
+        "age_days": 1.0,
+        "gold": 1.7,
+        "pred": 1.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7590B",
+        "age_days": 4.0,
+        "gold": 1.7,
+        "pred": 1.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7590B",
+        "age_days": 7.0,
+        "gold": 1.7,
+        "pred": 1.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7590B",
+        "age_days": 14.0,
+        "gold": 2.9,
+        "pred": 2.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7590B",
+        "age_days": 28.0,
+        "gold": 4.1,
+        "pred": 4.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7590B",
+        "age_days": 90.0,
+        "gold": 4.3,
+        "pred": 4.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7590B",
+        "age_days": 180.0,
+        "gold": 4.6,
+        "pred": 4.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7560B",
+        "age_days": 1.0,
+        "gold": 0.9,
+        "pred": 0.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7560B",
+        "age_days": 4.0,
+        "gold": 1.0,
+        "pred": 1.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7560B",
+        "age_days": 7.0,
+        "gold": 1.2,
+        "pred": 1.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7560B",
+        "age_days": 14.0,
+        "gold": 1.5,
+        "pred": 1.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7560B",
+        "age_days": 28.0,
+        "gold": 1.4,
+        "pred": 1.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7560B",
+        "age_days": 90.0,
+        "gold": 1.2,
+        "pred": 1.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "F7560B",
+        "age_days": 180.0,
+        "gold": 2.0,
+        "pred": 2.0,
+        "error": 0.0,
+        "match": "strict"
+      }
+    ],
+    "CBM0018": [
+      {
+        "mixture_original_id": "K1",
+        "age_days": 7.0,
+        "gold": 52.5,
+        "pred": 52.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "K1",
+        "age_days": 28.0,
+        "gold": 64.2,
+        "pred": 64.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "K1",
+        "age_days": 365.0,
+        "gold": 76.1,
+        "pred": 76.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "K2",
+        "age_days": 7.0,
+        "gold": 64.8,
+        "pred": 64.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "K2",
+        "age_days": 28.0,
+        "gold": 70.3,
+        "pred": 70.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "K2",
+        "age_days": 365.0,
+        "gold": 85.8,
+        "pred": 85.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "K3",
+        "age_days": 7.0,
+        "gold": 70.8,
+        "pred": 70.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "K3",
+        "age_days": 28.0,
+        "gold": 77.9,
+        "pred": 77.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "K3",
+        "age_days": 365.0,
+        "gold": 88.1,
+        "pred": 88.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "K4",
+        "age_days": 7.0,
+        "gold": 57.2,
+        "pred": 57.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "K4",
+        "age_days": 28.0,
+        "gold": 64.3,
+        "pred": 64.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "K4",
+        "age_days": 365.0,
+        "gold": 75.7,
+        "pred": 75.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "K5",
+        "age_days": 7.0,
+        "gold": 53.0,
+        "pred": 53.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "K5",
+        "age_days": 28.0,
+        "gold": 73.1,
+        "pred": 73.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "K5",
+        "age_days": 365.0,
+        "gold": 88.5,
+        "pred": 88.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "K6",
+        "age_days": 7.0,
+        "gold": 56.8,
+        "pred": 56.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "K6",
+        "age_days": 28.0,
+        "gold": 71.3,
+        "pred": 71.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "K6",
+        "age_days": 365.0,
+        "gold": 92.2,
+        "pred": 92.2,
+        "error": 0.0,
+        "match": "strict"
+      }
+    ],
+    "CBM0038": [
+      {
+        "mixture_original_id": "C0",
+        "age_days": 7.0,
+        "gold": 27.3,
+        "pred": 27.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "C0",
+        "age_days": 28.0,
+        "gold": 36.8,
+        "pred": 36.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "C0",
+        "age_days": 90.0,
+        "gold": 42.3,
+        "pred": 42.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M1",
+        "age_days": 7.0,
+        "gold": 25.7,
+        "pred": 25.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M1",
+        "age_days": 28.0,
+        "gold": 38.7,
+        "pred": 38.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M1",
+        "age_days": 90.0,
+        "gold": 43.5,
+        "pred": 43.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2",
+        "age_days": 7.0,
+        "gold": 25.1,
+        "pred": 25.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2",
+        "age_days": 28.0,
+        "gold": 40.6,
+        "pred": 40.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2",
+        "age_days": 90.0,
+        "gold": 46.1,
+        "pred": 46.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M3",
+        "age_days": 7.0,
+        "gold": 23.7,
+        "pred": 23.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M3",
+        "age_days": 28.0,
+        "gold": 37.9,
+        "pred": 37.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M3",
+        "age_days": 90.0,
+        "gold": 42.7,
+        "pred": 42.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M4",
+        "age_days": 7.0,
+        "gold": 21.5,
+        "pred": 21.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M4",
+        "age_days": 28.0,
+        "gold": 36.7,
+        "pred": 36.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M4",
+        "age_days": 90.0,
+        "gold": 41.3,
+        "pred": 41.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "U1",
+        "age_days": 7.0,
+        "gold": 27.4,
+        "pred": 27.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "U1",
+        "age_days": 28.0,
+        "gold": 39.9,
+        "pred": 39.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "U1",
+        "age_days": 90.0,
+        "gold": 45.8,
+        "pred": 45.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "U2",
+        "age_days": 7.0,
+        "gold": 28.3,
+        "pred": 28.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "U2",
+        "age_days": 28.0,
+        "gold": 43.8,
+        "pred": 43.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "U2",
+        "age_days": 90.0,
+        "gold": 51.2,
+        "pred": 51.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "U3",
+        "age_days": 7.0,
+        "gold": 25.9,
+        "pred": 25.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "U3",
+        "age_days": 28.0,
+        "gold": 39.1,
+        "pred": 39.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "U3",
+        "age_days": 90.0,
+        "gold": 44.4,
+        "pred": 44.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "U4",
+        "age_days": 7.0,
+        "gold": 24.6,
+        "pred": 24.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "U4",
+        "age_days": 28.0,
+        "gold": 38.3,
+        "pred": 38.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "U4",
+        "age_days": 90.0,
+        "gold": 42.8,
+        "pred": 42.8,
+        "error": 0.0,
+        "match": "strict"
+      }
+    ],
+    "CBM0047": [
+      {
+        "mixture_original_id": "24-Normal",
+        "age_days": 28.0,
+        "gold": 24.3,
+        "pred": 24.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "06-24-05",
+        "age_days": 28.0,
+        "gold": 21.2,
+        "pred": 21.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "06-24-10",
+        "age_days": 28.0,
+        "gold": 19.0,
+        "pred": 19.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "28-Normal",
+        "age_days": 28.0,
+        "gold": 27.9,
+        "pred": 27.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "10-28-05",
+        "age_days": 28.0,
+        "gold": 24.5,
+        "pred": 24.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "10-28-10",
+        "age_days": 28.0,
+        "gold": 22.6,
+        "pred": 22.6,
+        "error": 0.0,
+        "match": "strict"
+      }
+    ],
+    "CBM0048": [
+      {
+        "mixture_original_id": "0% CS + 100% S",
+        "age_days": 3.0,
+        "gold": 22.0,
+        "pred": 22.0,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "0% CS + 100% S",
+        "age_days": 7.0,
+        "gold": 23.3,
+        "pred": 23.3,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "0% CS + 100% S",
+        "age_days": 28.0,
+        "gold": 24.6,
+        "pred": 24.6,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "0% CS + 100% S",
+        "age_days": 56.0,
+        "gold": 25.3,
+        "pred": 25.3,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "0% CS + 100% S",
+        "age_days": 90.0,
+        "gold": 27.0,
+        "pred": 27.0,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "20% CS + 80% S",
+        "age_days": 3.0,
+        "gold": 22.1,
+        "pred": 22.1,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "20% CS + 80% S",
+        "age_days": 7.0,
+        "gold": 29.0,
+        "pred": 29.0,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "20% CS + 80% S",
+        "age_days": 28.0,
+        "gold": 31.0,
+        "pred": 31.0,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "20% CS + 80% S",
+        "age_days": 56.0,
+        "gold": 34.7,
+        "pred": 34.7,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "20% CS + 80% S",
+        "age_days": 90.0,
+        "gold": 36.0,
+        "pred": 36.0,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "40% CS + 60% S",
+        "age_days": 3.0,
+        "gold": 22.1,
+        "pred": 22.1,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "40% CS + 60% S",
+        "age_days": 7.0,
+        "gold": 30.6,
+        "pred": 30.6,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "40% CS + 60% S",
+        "age_days": 28.0,
+        "gold": 39.8,
+        "pred": 39.8,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "40% CS + 60% S",
+        "age_days": 56.0,
+        "gold": 40.0,
+        "pred": 40.0,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "40% CS + 60% S",
+        "age_days": 90.0,
+        "gold": 42.0,
+        "pred": 42.0,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "50% CS + 50% S",
+        "age_days": 3.0,
+        "gold": 20.3,
+        "pred": 20.3,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "50% CS + 50% S",
+        "age_days": 7.0,
+        "gold": 30.0,
+        "pred": 30.0,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "50% CS + 50% S",
+        "age_days": 28.0,
+        "gold": 42.7,
+        "pred": 42.7,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "50% CS + 50% S",
+        "age_days": 56.0,
+        "gold": 44.5,
+        "pred": 44.5,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "50% CS + 50% S",
+        "age_days": 90.0,
+        "gold": 50.3,
+        "pred": 50.3,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "60% CS + 40% S",
+        "age_days": 3.0,
+        "gold": 23.0,
+        "pred": 23.0,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "60% CS + 40% S",
+        "age_days": 7.0,
+        "gold": 28.0,
+        "pred": 28.0,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "60% CS + 40% S",
+        "age_days": 28.0,
+        "gold": 39.2,
+        "pred": 39.2,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "60% CS + 40% S",
+        "age_days": 56.0,
+        "gold": 42.0,
+        "pred": 42.0,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "60% CS + 40% S",
+        "age_days": 90.0,
+        "gold": 47.8,
+        "pred": 47.8,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "80% CS + 20% S",
+        "age_days": 3.0,
+        "gold": 23.1,
+        "pred": 23.1,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "80% CS + 20% S",
+        "age_days": 7.0,
+        "gold": 26.8,
+        "pred": 26.8,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "80% CS + 20% S",
+        "age_days": 28.0,
+        "gold": 35.0,
+        "pred": 35.0,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "80% CS + 20% S",
+        "age_days": 56.0,
+        "gold": 40.1,
+        "pred": 40.1,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "80% CS + 20% S",
+        "age_days": 90.0,
+        "gold": 44.8,
+        "pred": 44.8,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "100% CS + 0% S",
+        "age_days": 3.0,
+        "gold": 20.8,
+        "pred": 20.8,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "100% CS + 0% S",
+        "age_days": 7.0,
+        "gold": 23.3,
+        "pred": 23.3,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "100% CS + 0% S",
+        "age_days": 28.0,
+        "gold": 26.1,
+        "pred": 26.1,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "100% CS + 0% S",
+        "age_days": 56.0,
+        "gold": 32.0,
+        "pred": 32.0,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "100% CS + 0% S",
+        "age_days": 90.0,
+        "gold": 35.5,
+        "pred": 35.5,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "0% CS + 100% S",
+        "age_days": 7.0,
+        "gold": 36.2,
+        "pred": 36.2,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "0% CS + 100% S",
+        "age_days": 28.0,
+        "gold": 45.0,
+        "pred": 45.0,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "10% CS + 90% S",
+        "age_days": 7.0,
+        "gold": 38.8,
+        "pred": 38.8,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "10% CS + 90% S",
+        "age_days": 28.0,
+        "gold": 46.0,
+        "pred": 46.0,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "20% CS + 80% S",
+        "age_days": 7.0,
+        "gold": 40.2,
+        "pred": 40.2,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "20% CS + 80% S",
+        "age_days": 28.0,
+        "gold": 47.0,
+        "pred": 47.0,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "40% CS + 60% S",
+        "age_days": 7.0,
+        "gold": 38.7,
+        "pred": 38.7,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "40% CS + 60% S",
+        "age_days": 28.0,
+        "gold": 47.1,
+        "pred": 47.1,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "50% CS + 50% S",
+        "age_days": 7.0,
+        "gold": 38.1,
+        "pred": 38.1,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "50% CS + 50% S",
+        "age_days": 28.0,
+        "gold": 47.0,
+        "pred": 47.0,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "60% CS + 40% S",
+        "age_days": 7.0,
+        "gold": 37.7,
+        "pred": 37.7,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "60% CS + 40% S",
+        "age_days": 28.0,
+        "gold": 46.0,
+        "pred": 46.0,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "80% CS + 20% S",
+        "age_days": 7.0,
+        "gold": 27.8,
+        "pred": 27.8,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "80% CS + 20% S",
+        "age_days": 28.0,
+        "gold": 34.8,
+        "pred": 34.8,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "100% CS + 0% S",
+        "age_days": 7.0,
+        "gold": 29.0,
+        "pred": 29.0,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "100% CS + 0% S",
+        "age_days": 28.0,
+        "gold": 35.1,
+        "pred": 35.1,
+        "error": 0,
+        "match": "soft"
+      }
+    ],
+    "CBM0050": [
+      {
+        "mixture_original_id": "GP0.0",
+        "age_days": 28.0,
+        "gold": 25.3,
+        "pred": 25.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "IP0.0",
+        "age_days": 28.0,
+        "gold": 21.5,
+        "pred": 21.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GP0.1",
+        "age_days": 28.0,
+        "gold": 24.6,
+        "pred": 24.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GP0.2",
+        "age_days": 28.0,
+        "gold": 26.3,
+        "pred": 26.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GP0.3",
+        "age_days": 28.0,
+        "gold": 24.6,
+        "pred": 24.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "IP0.1",
+        "age_days": 28.0,
+        "gold": 21.7,
+        "pred": 21.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "IP0.2",
+        "age_days": 28.0,
+        "gold": 22.7,
+        "pred": 22.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "IP0.3",
+        "age_days": 28.0,
+        "gold": 22.8,
+        "pred": 22.8,
+        "error": 0.0,
+        "match": "strict"
+      }
+    ],
+    "CBM0052": [
+      {
+        "mixture_original_id": "M1",
+        "age_days": 28.0,
+        "gold": 4.95,
+        "pred": 4.95,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M2",
+        "age_days": 28.0,
+        "gold": 9.81,
+        "pred": 9.81,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M3",
+        "age_days": 28.0,
+        "gold": 13.24,
+        "pred": 13.24,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M4",
+        "age_days": 28.0,
+        "gold": 13.49,
+        "pred": 13.49,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M5",
+        "age_days": 28.0,
+        "gold": 10.3,
+        "pred": 10.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M6",
+        "age_days": 28.0,
+        "gold": 15.2,
+        "pred": 15.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M7",
+        "age_days": 28.0,
+        "gold": 16.19,
+        "pred": 16.19,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M8",
+        "age_days": 28.0,
+        "gold": 16.68,
+        "pred": 16.68,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M9",
+        "age_days": 28.0,
+        "gold": 17.66,
+        "pred": 17.66,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M10",
+        "age_days": 28.0,
+        "gold": 18.15,
+        "pred": 18.15,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M11",
+        "age_days": 28.0,
+        "gold": 26.7,
+        "pred": 26.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "CS1",
+        "age_days": 28.0,
+        "gold": 23.4,
+        "pred": 23.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "CS2",
+        "age_days": 28.0,
+        "gold": 16.72,
+        "pred": 16.72,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "CS3",
+        "age_days": 28.0,
+        "gold": 13.38,
+        "pred": 13.38,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "CS4",
+        "age_days": 28.0,
+        "gold": 19.5,
+        "pred": 19.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "CS5",
+        "age_days": 28.0,
+        "gold": 16.16,
+        "pred": 16.16,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "CS6",
+        "age_days": 28.0,
+        "gold": 13.38,
+        "pred": 13.38,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "CS7",
+        "age_days": 28.0,
+        "gold": 27.2,
+        "pred": 27.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "CS8",
+        "age_days": 28.0,
+        "gold": 26.7,
+        "pred": 26.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "CS9",
+        "age_days": 28.0,
+        "gold": 14.5,
+        "pred": 14.5,
+        "error": 0.0,
+        "match": "strict"
+      }
+    ],
+    "CBM0053": [
+      {
+        "mixture_original_id": "M-RAC0",
+        "age_days": 7.0,
+        "gold": 28.77,
+        "pred": 28.77,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M-RAC0",
+        "age_days": 28.0,
+        "gold": 49.45,
+        "pred": 49.45,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M-RAC0",
+        "age_days": 56.0,
+        "gold": 53.83,
+        "pred": 53.83,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M-RAC0",
+        "age_days": 90.0,
+        "gold": 55.33,
+        "pred": 55.33,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M-RAC25",
+        "age_days": 7.0,
+        "gold": 27.9,
+        "pred": 27.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M-RAC25",
+        "age_days": 28.0,
+        "gold": 45.75,
+        "pred": 45.75,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M-RAC25",
+        "age_days": 56.0,
+        "gold": 46.0,
+        "pred": 46.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M-RAC25",
+        "age_days": 90.0,
+        "gold": 48.17,
+        "pred": 48.17,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M-RAC50",
+        "age_days": 7.0,
+        "gold": 35.33,
+        "pred": 35.33,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M-RAC50",
+        "age_days": 28.0,
+        "gold": 42.5,
+        "pred": 42.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M-RAC50",
+        "age_days": 56.0,
+        "gold": 43.83,
+        "pred": 43.83,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M-RAC50",
+        "age_days": 90.0,
+        "gold": 44.1,
+        "pred": 44.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M-RAC100",
+        "age_days": 7.0,
+        "gold": 31.5,
+        "pred": 31.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M-RAC100",
+        "age_days": 28.0,
+        "gold": 40.8,
+        "pred": 40.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M-RAC100",
+        "age_days": 56.0,
+        "gold": 41.08,
+        "pred": 41.08,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "M-RAC100",
+        "age_days": 90.0,
+        "gold": 41.67,
+        "pred": 41.67,
+        "error": 0.0,
+        "match": "strict"
+      }
+    ],
+    "CBM0057": [
+      {
+        "mixture_original_id": "Control",
+        "age_days": 7.0,
+        "gold": 65.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "Control",
+        "age_days": 28.0,
+        "gold": 72.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "F25-C0",
+        "age_days": 7.0,
+        "gold": 57.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "F25-C0",
+        "age_days": 28.0,
+        "gold": 62.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "F50-C0",
+        "age_days": 7.0,
+        "gold": 56.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "F50-C0",
+        "age_days": 28.0,
+        "gold": 68.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "F75-C0",
+        "age_days": 7.0,
+        "gold": 61.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "F75-C0",
+        "age_days": 28.0,
+        "gold": 68.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "F100-C0",
+        "age_days": 7.0,
+        "gold": 65.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "F100-C0",
+        "age_days": 28.0,
+        "gold": 71.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "F0-C25",
+        "age_days": 7.0,
+        "gold": 73.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "F0-C25",
+        "age_days": 28.0,
+        "gold": 77.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "F0-C50",
+        "age_days": 7.0,
+        "gold": 68.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "F0-C50",
+        "age_days": 28.0,
+        "gold": 74.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "F0-C75",
+        "age_days": 7.0,
+        "gold": 58.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "F0-C75",
+        "age_days": 28.0,
+        "gold": 71.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "F0-C100",
+        "age_days": 7.0,
+        "gold": 67.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "F0-C100",
+        "age_days": 28.0,
+        "gold": 74.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "F50-C50",
+        "age_days": 7.0,
+        "gold": 58.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "F50-C50",
+        "age_days": 28.0,
+        "gold": 73.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "F100-C100",
+        "age_days": 7.0,
+        "gold": 65.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "F100-C100",
+        "age_days": 28.0,
+        "gold": 72.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      }
+    ],
+    "CBM0083": [
+      {
+        "mixture_original_id": "REF",
+        "age_days": 1.0,
+        "gold": 113.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "REF",
+        "age_days": 3.0,
+        "gold": 126.1,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "REF",
+        "age_days": 7.0,
+        "gold": 135.6,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "REF",
+        "age_days": 28.0,
+        "gold": 162.9,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "REF",
+        "age_days": 91.0,
+        "gold": 173.6,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA10",
+        "age_days": 3.0,
+        "gold": 131.4,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA10",
+        "age_days": 7.0,
+        "gold": 152.2,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA10",
+        "age_days": 28.0,
+        "gold": 165.2,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA10",
+        "age_days": 91.0,
+        "gold": 178.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20",
+        "age_days": 1.0,
+        "gold": 80.5,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20",
+        "age_days": 3.0,
+        "gold": 122.1,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20",
+        "age_days": 7.0,
+        "gold": 142.3,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20",
+        "age_days": 28.0,
+        "gold": 175.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20",
+        "age_days": 91.0,
+        "gold": 186.9,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "SF10",
+        "age_days": 3.0,
+        "gold": 122.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "SF10",
+        "age_days": 7.0,
+        "gold": 151.7,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "SF10",
+        "age_days": 28.0,
+        "gold": 170.6,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "SF10",
+        "age_days": 91.0,
+        "gold": 193.7,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "SF20",
+        "age_days": 1.0,
+        "gold": 102.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "SF20",
+        "age_days": 3.0,
+        "gold": 113.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "SF20",
+        "age_days": 7.0,
+        "gold": 137.3,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "SF20",
+        "age_days": 28.0,
+        "gold": 167.5,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "SF20",
+        "age_days": 91.0,
+        "gold": 183.2,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "SF30",
+        "age_days": 3.0,
+        "gold": 99.5,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "SF30",
+        "age_days": 7.0,
+        "gold": 121.8,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "SF30",
+        "age_days": 28.0,
+        "gold": 145.4,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "SF30",
+        "age_days": 91.0,
+        "gold": 174.1,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA10-SF10",
+        "age_days": 1.0,
+        "gold": 98.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA10-SF10",
+        "age_days": 3.0,
+        "gold": 135.9,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA10-SF10",
+        "age_days": 7.0,
+        "gold": 158.8,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA10-SF10",
+        "age_days": 28.0,
+        "gold": 185.6,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA10-SF10",
+        "age_days": 91.0,
+        "gold": 205.5,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-SF10",
+        "age_days": 3.0,
+        "gold": 105.5,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-SF10",
+        "age_days": 7.0,
+        "gold": 136.3,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-SF10",
+        "age_days": 28.0,
+        "gold": 165.7,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-SF10",
+        "age_days": 91.0,
+        "gold": 171.7,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA30-SF10",
+        "age_days": 3.0,
+        "gold": 85.2,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA30-SF10",
+        "age_days": 7.0,
+        "gold": 118.6,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA30-SF10",
+        "age_days": 28.0,
+        "gold": 154.1,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA30-SF10",
+        "age_days": 91.0,
+        "gold": 167.2,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-d9.0",
+        "age_days": 1.0,
+        "gold": 49.9,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-d9.0",
+        "age_days": 3.0,
+        "gold": 95.9,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-d9.0",
+        "age_days": 7.0,
+        "gold": 114.6,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-d9.0",
+        "age_days": 28.0,
+        "gold": 134.7,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-d9.0",
+        "age_days": 91.0,
+        "gold": 156.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-d6.3",
+        "age_days": 1.0,
+        "gold": 79.9,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-d6.3",
+        "age_days": 3.0,
+        "gold": 102.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-d6.3",
+        "age_days": 7.0,
+        "gold": 134.5,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-d6.3",
+        "age_days": 28.0,
+        "gold": 161.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-d6.3",
+        "age_days": 91.0,
+        "gold": 178.7,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-d5.6",
+        "age_days": 1.0,
+        "gold": 79.9,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-d5.6",
+        "age_days": 3.0,
+        "gold": 122.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-d5.6",
+        "age_days": 7.0,
+        "gold": 141.9,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-d5.6",
+        "age_days": 28.0,
+        "gold": 175.5,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-d5.6",
+        "age_days": 91.0,
+        "gold": 187.1,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-d3.6",
+        "age_days": 1.0,
+        "gold": 95.4,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-d3.6",
+        "age_days": 3.0,
+        "gold": 147.6,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-d3.6",
+        "age_days": 7.0,
+        "gold": 154.7,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-d3.6",
+        "age_days": 28.0,
+        "gold": 180.7,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA20-d3.6",
+        "age_days": 91.0,
+        "gold": 204.5,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA5-SF15",
+        "age_days": 1.0,
+        "gold": 95.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA5-SF15",
+        "age_days": 3.0,
+        "gold": 129.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA5-SF15",
+        "age_days": 7.0,
+        "gold": 138.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA5-SF15",
+        "age_days": 28.0,
+        "gold": 175.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA5-SF15",
+        "age_days": 91.0,
+        "gold": 191.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA15-SF5",
+        "age_days": 1.0,
+        "gold": 92.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA15-SF5",
+        "age_days": 3.0,
+        "gold": 129.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA15-SF5",
+        "age_days": 7.0,
+        "gold": 152.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA15-SF5",
+        "age_days": 28.0,
+        "gold": 176.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RHA15-SF5",
+        "age_days": 91.0,
+        "gold": 197.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      }
+    ],
+    "CBM0085": [
+      {
+        "mixture_original_id": "1",
+        "age_days": 1.0,
+        "gold": 22.18,
+        "pred": 22.18,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "1",
+        "age_days": 3.0,
+        "gold": 32.8,
+        "pred": 32.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "1",
+        "age_days": 7.0,
+        "gold": 38.94,
+        "pred": 38.94,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "1",
+        "age_days": 28.0,
+        "gold": 45.54,
+        "pred": 45.54,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "2",
+        "age_days": 1.0,
+        "gold": 19.84,
+        "pred": 19.84,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "2",
+        "age_days": 3.0,
+        "gold": 33.8,
+        "pred": 33.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "2",
+        "age_days": 7.0,
+        "gold": 41.09,
+        "pred": 41.09,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "2",
+        "age_days": 28.0,
+        "gold": 46.15,
+        "pred": 46.15,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "3",
+        "age_days": 1.0,
+        "gold": 27.79,
+        "pred": 27.79,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "3",
+        "age_days": 3.0,
+        "gold": 36.19,
+        "pred": 36.19,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "3",
+        "age_days": 7.0,
+        "gold": 42.05,
+        "pred": 42.05,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "3",
+        "age_days": 28.0,
+        "gold": 46.28,
+        "pred": 46.28,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "4",
+        "age_days": 1.0,
+        "gold": 31.67,
+        "pred": 31.67,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "4",
+        "age_days": 3.0,
+        "gold": 36.74,
+        "pred": 36.74,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "4",
+        "age_days": 7.0,
+        "gold": 42.12,
+        "pred": 42.12,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "4",
+        "age_days": 28.0,
+        "gold": 48.33,
+        "pred": 48.33,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "5",
+        "age_days": 1.0,
+        "gold": 29.33,
+        "pred": 29.33,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "5",
+        "age_days": 3.0,
+        "gold": 36.06,
+        "pred": 36.06,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "5",
+        "age_days": 7.0,
+        "gold": 40.15,
+        "pred": 40.15,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "5",
+        "age_days": 28.0,
+        "gold": 46.51,
+        "pred": 46.51,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "6",
+        "age_days": 1.0,
+        "gold": 22.16,
+        "pred": 22.16,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "6",
+        "age_days": 3.0,
+        "gold": 38.04,
+        "pred": 38.04,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "6",
+        "age_days": 7.0,
+        "gold": 42.05,
+        "pred": 42.05,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "6",
+        "age_days": 28.0,
+        "gold": 47.22,
+        "pred": 47.22,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "7",
+        "age_days": 1.0,
+        "gold": 22.98,
+        "pred": 22.98,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "7",
+        "age_days": 3.0,
+        "gold": 36.09,
+        "pred": 36.09,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "7",
+        "age_days": 7.0,
+        "gold": 41.66,
+        "pred": 41.66,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "7",
+        "age_days": 28.0,
+        "gold": 46.35,
+        "pred": 46.35,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "8",
+        "age_days": 1.0,
+        "gold": 17.16,
+        "pred": 17.16,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "8",
+        "age_days": 3.0,
+        "gold": 32.17,
+        "pred": 32.17,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "8",
+        "age_days": 7.0,
+        "gold": 38.29,
+        "pred": 38.29,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "8",
+        "age_days": 28.0,
+        "gold": 42.75,
+        "pred": 42.75,
+        "error": 0.0,
+        "match": "strict"
+      }
+    ],
+    "CBM0098": [
+      {
+        "mixture_original_id": "OPC",
+        "age_days": 1.0,
+        "gold": 43.2,
+        "pred": 43.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "OPC",
+        "age_days": 3.0,
+        "gold": 66.4,
+        "pred": 66.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "OPC",
+        "age_days": 7.0,
+        "gold": 74.8,
+        "pred": 74.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "OPC",
+        "age_days": 28.0,
+        "gold": 86.7,
+        "pred": 86.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "OPC",
+        "age_days": 90.0,
+        "gold": 95.6,
+        "pred": 95.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "OPC",
+        "age_days": 180.0,
+        "gold": 102.4,
+        "pred": 102.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "OPC",
+        "age_days": 365.0,
+        "gold": 105.7,
+        "pred": 105.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "SF5",
+        "age_days": 1.0,
+        "gold": 47.3,
+        "pred": 47.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "SF5",
+        "age_days": 3.0,
+        "gold": 74.1,
+        "pred": 74.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "SF5",
+        "age_days": 7.0,
+        "gold": 85.9,
+        "pred": 85.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "SF5",
+        "age_days": 28.0,
+        "gold": 105.7,
+        "pred": 105.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "SF5",
+        "age_days": 90.0,
+        "gold": 115.1,
+        "pred": 115.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "SF5",
+        "age_days": 180.0,
+        "gold": 121.7,
+        "pred": 121.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "SF5",
+        "age_days": 365.0,
+        "gold": 124.1,
+        "pred": 124.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "SF10",
+        "age_days": 1.0,
+        "gold": 46.9,
+        "pred": 46.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "SF10",
+        "age_days": 3.0,
+        "gold": 72.8,
+        "pred": 72.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "SF10",
+        "age_days": 7.0,
+        "gold": 86.4,
+        "pred": 86.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "SF10",
+        "age_days": 28.0,
+        "gold": 113.9,
+        "pred": 113.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "SF10",
+        "age_days": 90.0,
+        "gold": 123.8,
+        "pred": 123.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "SF10",
+        "age_days": 180.0,
+        "gold": 126.1,
+        "pred": 126.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "SF10",
+        "age_days": 365.0,
+        "gold": 127.5,
+        "pred": 127.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "SF15",
+        "age_days": 1.0,
+        "gold": 46.4,
+        "pred": 46.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "SF15",
+        "age_days": 3.0,
+        "gold": 72.4,
+        "pred": 72.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "SF15",
+        "age_days": 7.0,
+        "gold": 87.0,
+        "pred": 87.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "SF15",
+        "age_days": 28.0,
+        "gold": 117.5,
+        "pred": 117.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "SF15",
+        "age_days": 90.0,
+        "gold": 126.9,
+        "pred": 126.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "SF15",
+        "age_days": 180.0,
+        "gold": 128.3,
+        "pred": 128.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "SF15",
+        "age_days": 365.0,
+        "gold": 129.1,
+        "pred": 129.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MK5",
+        "age_days": 1.0,
+        "gold": 49.4,
+        "pred": 49.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MK5",
+        "age_days": 3.0,
+        "gold": 70.6,
+        "pred": 70.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MK5",
+        "age_days": 7.0,
+        "gold": 79.0,
+        "pred": 79.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MK5",
+        "age_days": 28.0,
+        "gold": 91.5,
+        "pred": 91.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MK5",
+        "age_days": 90.0,
+        "gold": 99.3,
+        "pred": 99.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MK5",
+        "age_days": 180.0,
+        "gold": 104.0,
+        "pred": 104.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MK5",
+        "age_days": 365.0,
+        "gold": 107.0,
+        "pred": 107.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MK10",
+        "age_days": 1.0,
+        "gold": 45.3,
+        "pred": 45.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MK10",
+        "age_days": 3.0,
+        "gold": 69.8,
+        "pred": 69.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MK10",
+        "age_days": 7.0,
+        "gold": 83.0,
+        "pred": 83.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MK10",
+        "age_days": 28.0,
+        "gold": 103.7,
+        "pred": 103.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MK10",
+        "age_days": 90.0,
+        "gold": 106.7,
+        "pred": 106.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MK10",
+        "age_days": 180.0,
+        "gold": 107.9,
+        "pred": 107.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MK10",
+        "age_days": 365.0,
+        "gold": 110.0,
+        "pred": 110.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MK15",
+        "age_days": 1.0,
+        "gold": 42.2,
+        "pred": 42.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MK15",
+        "age_days": 3.0,
+        "gold": 68.0,
+        "pred": 68.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MK15",
+        "age_days": 7.0,
+        "gold": 83.8,
+        "pred": 83.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MK15",
+        "age_days": 28.0,
+        "gold": 103.4,
+        "pred": 103.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MK15",
+        "age_days": 90.0,
+        "gold": 105.4,
+        "pred": 105.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MK15",
+        "age_days": 180.0,
+        "gold": 106.8,
+        "pred": 106.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MK15",
+        "age_days": 365.0,
+        "gold": 109.0,
+        "pred": 109.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA10",
+        "age_days": 1.0,
+        "gold": 39.8,
+        "pred": 39.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA10",
+        "age_days": 3.0,
+        "gold": 62.6,
+        "pred": 62.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA10",
+        "age_days": 7.0,
+        "gold": 71.7,
+        "pred": 71.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA10",
+        "age_days": 28.0,
+        "gold": 85.7,
+        "pred": 85.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA10",
+        "age_days": 90.0,
+        "gold": 97.5,
+        "pred": 97.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA10",
+        "age_days": 180.0,
+        "gold": 106.0,
+        "pred": 106.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA10",
+        "age_days": 365.0,
+        "gold": 109.5,
+        "pred": 109.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA20",
+        "age_days": 1.0,
+        "gold": 28.9,
+        "pred": 28.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA20",
+        "age_days": 3.0,
+        "gold": 58.0,
+        "pred": 58.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA20",
+        "age_days": 7.0,
+        "gold": 69.6,
+        "pred": 69.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA20",
+        "age_days": 28.0,
+        "gold": 84.3,
+        "pred": 84.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA20",
+        "age_days": 90.0,
+        "gold": 100.0,
+        "pred": 100.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA20",
+        "age_days": 180.0,
+        "gold": 109.9,
+        "pred": 109.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA20",
+        "age_days": 365.0,
+        "gold": 116.8,
+        "pred": 116.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA30",
+        "age_days": 1.0,
+        "gold": 20.6,
+        "pred": 20.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA30",
+        "age_days": 3.0,
+        "gold": 48.6,
+        "pred": 48.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA30",
+        "age_days": 7.0,
+        "gold": 61.6,
+        "pred": 61.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA30",
+        "age_days": 28.0,
+        "gold": 82.1,
+        "pred": 82.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA30",
+        "age_days": 90.0,
+        "gold": 97.9,
+        "pred": 97.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA30",
+        "age_days": 180.0,
+        "gold": 109.2,
+        "pred": 109.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA30",
+        "age_days": 365.0,
+        "gold": 117.9,
+        "pred": 117.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GGBS20",
+        "age_days": 1.0,
+        "gold": 30.9,
+        "pred": 30.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GGBS20",
+        "age_days": 3.0,
+        "gold": 61.5,
+        "pred": 61.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GGBS20",
+        "age_days": 7.0,
+        "gold": 79.6,
+        "pred": 79.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GGBS20",
+        "age_days": 28.0,
+        "gold": 95.3,
+        "pred": 95.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GGBS20",
+        "age_days": 90.0,
+        "gold": 103.8,
+        "pred": 103.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GGBS20",
+        "age_days": 180.0,
+        "gold": 109.6,
+        "pred": 109.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GGBS20",
+        "age_days": 365.0,
+        "gold": 111.2,
+        "pred": 111.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GGBS40",
+        "age_days": 1.0,
+        "gold": 19.5,
+        "pred": 19.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GGBS40",
+        "age_days": 3.0,
+        "gold": 51.7,
+        "pred": 51.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GGBS40",
+        "age_days": 7.0,
+        "gold": 73.9,
+        "pred": 73.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GGBS40",
+        "age_days": 28.0,
+        "gold": 87.6,
+        "pred": 87.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GGBS40",
+        "age_days": 90.0,
+        "gold": 99.0,
+        "pred": 99.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GGBS40",
+        "age_days": 180.0,
+        "gold": 102.9,
+        "pred": 102.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GGBS40",
+        "age_days": 365.0,
+        "gold": 104.6,
+        "pred": 104.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GGBS60",
+        "age_days": 1.0,
+        "gold": 2.0,
+        "pred": 2.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GGBS60",
+        "age_days": 3.0,
+        "gold": 32.2,
+        "pred": 32.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GGBS60",
+        "age_days": 7.0,
+        "gold": 57.6,
+        "pred": 57.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GGBS60",
+        "age_days": 28.0,
+        "gold": 86.7,
+        "pred": 86.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GGBS60",
+        "age_days": 90.0,
+        "gold": 97.7,
+        "pred": 97.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GGBS60",
+        "age_days": 180.0,
+        "gold": 99.9,
+        "pred": 99.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GGBS60",
+        "age_days": 365.0,
+        "gold": 102.5,
+        "pred": 102.5,
+        "error": 0.0,
+        "match": "strict"
+      }
+    ],
+    "CBM0099": [
+      {
+        "mixture_original_id": "WC55_CTRL",
+        "age_days": 28.0,
+        "gold": 47.2,
+        "pred": 47.2,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "WC55_F1050_V033",
+        "age_days": 28.0,
+        "gold": 47.9,
+        "pred": 47.9,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "WC55_F1050_V067",
+        "age_days": 28.0,
+        "gold": 48.3,
+        "pred": 48.3,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "WC55_F1050_V100",
+        "age_days": 28.0,
+        "gold": 49.2,
+        "pred": 49.2,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "WC55_F2000_V033",
+        "age_days": 28.0,
+        "gold": 49.4,
+        "pred": 49.4,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "WC55_F2000_V067",
+        "age_days": 28.0,
+        "gold": 47.5,
+        "pred": 47.5,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "WC55_F2000_V100",
+        "age_days": 28.0,
+        "gold": 50.9,
+        "pred": 50.9,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "WC45_CTRL",
+        "age_days": 28.0,
+        "gold": 56.8,
+        "pred": 56.8,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "WC45_F1050_V033",
+        "age_days": 28.0,
+        "gold": 59.6,
+        "pred": 59.6,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "WC45_F1050_V067",
+        "age_days": 28.0,
+        "gold": 60.5,
+        "pred": 60.5,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "WC45_F1050_V100",
+        "age_days": 28.0,
+        "gold": 59.9,
+        "pred": 59.9,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "WC45_F2000_V033",
+        "age_days": 28.0,
+        "gold": 56.9,
+        "pred": 56.9,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "WC45_F2000_V067",
+        "age_days": 28.0,
+        "gold": 59.4,
+        "pred": 59.4,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "WC45_F2000_V100",
+        "age_days": 28.0,
+        "gold": 61.1,
+        "pred": 61.1,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "WC35_CTRL",
+        "age_days": 28.0,
+        "gold": 71.2,
+        "pred": 71.2,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "WC35_F1050_V033",
+        "age_days": 28.0,
+        "gold": 71.5,
+        "pred": 71.5,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "WC35_F1050_V067",
+        "age_days": 28.0,
+        "gold": 71.9,
+        "pred": 71.9,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "WC35_F1050_V100",
+        "age_days": 28.0,
+        "gold": 72.3,
+        "pred": 72.3,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "WC35_F2000_V033",
+        "age_days": 28.0,
+        "gold": 74.9,
+        "pred": 74.9,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "WC35_F2000_V067",
+        "age_days": 28.0,
+        "gold": 71.3,
+        "pred": 71.3,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "WC35_F2000_V100",
+        "age_days": 28.0,
+        "gold": 73.0,
+        "pred": 73.0,
+        "error": 0,
+        "match": "soft"
+      }
+    ],
+    "CBM0129": [
+      {
+        "mixture_original_id": "1",
+        "age_days": 28.0,
+        "gold": 20.0,
+        "pred": 20.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "2",
+        "age_days": 28.0,
+        "gold": 30.0,
+        "pred": 30.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "3",
+        "age_days": 28.0,
+        "gold": 46.0,
+        "pred": 46.0,
+        "error": 0.0,
+        "match": "strict"
+      }
+    ],
+    "CBM0131": [
+      {
+        "mixture_original_id": "Control",
+        "age_days": 7.0,
+        "gold": 64.9,
+        "pred": 64.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "Control",
+        "age_days": 28.0,
+        "gold": 75.9,
+        "pred": 75.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "Control",
+        "age_days": 90.0,
+        "gold": 85.0,
+        "pred": 85.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "Control",
+        "age_days": 400.0,
+        "gold": 100.5,
+        "pred": 100.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA15",
+        "age_days": 7.0,
+        "gold": 62.0,
+        "pred": 62.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA15",
+        "age_days": 28.0,
+        "gold": 74.2,
+        "pred": 74.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA15",
+        "age_days": 90.0,
+        "gold": 87.0,
+        "pred": 87.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA15",
+        "age_days": 400.0,
+        "gold": 102.0,
+        "pred": 102.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA25",
+        "age_days": 7.0,
+        "gold": 61.4,
+        "pred": 61.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA25",
+        "age_days": 28.0,
+        "gold": 73.4,
+        "pred": 73.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA25",
+        "age_days": 90.0,
+        "gold": 86.3,
+        "pred": 86.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA25",
+        "age_days": 400.0,
+        "gold": 105.7,
+        "pred": 105.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA35",
+        "age_days": 7.0,
+        "gold": 55.1,
+        "pred": 55.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA35",
+        "age_days": 28.0,
+        "gold": 67.5,
+        "pred": 67.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA35",
+        "age_days": 90.0,
+        "gold": 79.4,
+        "pred": 79.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "FA35",
+        "age_days": 400.0,
+        "gold": 92.2,
+        "pred": 92.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GBFS20",
+        "age_days": 7.0,
+        "gold": 62.3,
+        "pred": 62.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GBFS20",
+        "age_days": 28.0,
+        "gold": 77.9,
+        "pred": 77.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GBFS20",
+        "age_days": 90.0,
+        "gold": 87.9,
+        "pred": 87.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GBFS20",
+        "age_days": 400.0,
+        "gold": 101.8,
+        "pred": 101.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GBFS40",
+        "age_days": 7.0,
+        "gold": 63.4,
+        "pred": 63.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GBFS40",
+        "age_days": 28.0,
+        "gold": 74.8,
+        "pred": 74.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GBFS40",
+        "age_days": 90.0,
+        "gold": 89.1,
+        "pred": 89.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GBFS40",
+        "age_days": 400.0,
+        "gold": 96.8,
+        "pred": 96.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GBFS60",
+        "age_days": 7.0,
+        "gold": 58.1,
+        "pred": 58.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GBFS60",
+        "age_days": 28.0,
+        "gold": 71.6,
+        "pred": 71.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GBFS60",
+        "age_days": 90.0,
+        "gold": 80.7,
+        "pred": 80.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "GBFS60",
+        "age_days": 400.0,
+        "gold": 85.5,
+        "pred": 85.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "LP10",
+        "age_days": 7.0,
+        "gold": 60.4,
+        "pred": 60.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "LP10",
+        "age_days": 28.0,
+        "gold": 69.3,
+        "pred": 69.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "LP10",
+        "age_days": 90.0,
+        "gold": 80.2,
+        "pred": 80.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "LP10",
+        "age_days": 400.0,
+        "gold": 86.0,
+        "pred": 86.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "LP20",
+        "age_days": 7.0,
+        "gold": 57.4,
+        "pred": 57.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "LP20",
+        "age_days": 28.0,
+        "gold": 65.2,
+        "pred": 65.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "LP20",
+        "age_days": 90.0,
+        "gold": 74.2,
+        "pred": 74.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "LP20",
+        "age_days": 400.0,
+        "gold": 78.6,
+        "pred": 78.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "LP30",
+        "age_days": 7.0,
+        "gold": 54.8,
+        "pred": 54.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "LP30",
+        "age_days": 28.0,
+        "gold": 60.2,
+        "pred": 60.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "LP30",
+        "age_days": 90.0,
+        "gold": 67.2,
+        "pred": 67.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "LP30",
+        "age_days": 400.0,
+        "gold": 72.4,
+        "pred": 72.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BP10",
+        "age_days": 7.0,
+        "gold": 62.9,
+        "pred": 62.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BP10",
+        "age_days": 28.0,
+        "gold": 72.1,
+        "pred": 72.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BP10",
+        "age_days": 90.0,
+        "gold": 83.3,
+        "pred": 83.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BP10",
+        "age_days": 400.0,
+        "gold": 89.5,
+        "pred": 89.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BP20",
+        "age_days": 7.0,
+        "gold": 59.7,
+        "pred": 59.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BP20",
+        "age_days": 28.0,
+        "gold": 65.9,
+        "pred": 65.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BP20",
+        "age_days": 90.0,
+        "gold": 77.3,
+        "pred": 77.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BP20",
+        "age_days": 400.0,
+        "gold": 81.9,
+        "pred": 81.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BP30",
+        "age_days": 7.0,
+        "gold": 51.7,
+        "pred": 51.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BP30",
+        "age_days": 28.0,
+        "gold": 62.2,
+        "pred": 62.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BP30",
+        "age_days": 90.0,
+        "gold": 72.4,
+        "pred": 72.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BP30",
+        "age_days": 400.0,
+        "gold": 78.4,
+        "pred": 78.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MP10",
+        "age_days": 7.0,
+        "gold": 63.9,
+        "pred": 63.9,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MP10",
+        "age_days": 28.0,
+        "gold": 76.3,
+        "pred": 76.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MP10",
+        "age_days": 90.0,
+        "gold": 86.3,
+        "pred": 86.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MP10",
+        "age_days": 400.0,
+        "gold": 97.6,
+        "pred": 97.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MP20",
+        "age_days": 7.0,
+        "gold": 64.0,
+        "pred": 64.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MP20",
+        "age_days": 28.0,
+        "gold": 77.5,
+        "pred": 77.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MP20",
+        "age_days": 90.0,
+        "gold": 82.2,
+        "pred": 82.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MP20",
+        "age_days": 400.0,
+        "gold": 96.8,
+        "pred": 96.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MP30",
+        "age_days": 7.0,
+        "gold": 59.4,
+        "pred": 59.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MP30",
+        "age_days": 28.0,
+        "gold": 70.8,
+        "pred": 70.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MP30",
+        "age_days": 90.0,
+        "gold": 80.6,
+        "pred": 80.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "MP30",
+        "age_days": 400.0,
+        "gold": 93.4,
+        "pred": 93.4,
+        "error": 0.0,
+        "match": "strict"
+      }
+    ],
+    "CBM0134": [
+      {
+        "mixture_original_id": "RC",
+        "age_days": 7.0,
+        "gold": 32.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "RC",
+        "age_days": 28.0,
+        "gold": 35.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "CA15%",
+        "age_days": 7.0,
+        "gold": 30.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "CA15%",
+        "age_days": 28.0,
+        "gold": 33.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "CB25%",
+        "age_days": 7.0,
+        "gold": 30.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "CB25%",
+        "age_days": 28.0,
+        "gold": 35.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "CB35%",
+        "age_days": 7.0,
+        "gold": 31.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "CB35%",
+        "age_days": 28.0,
+        "gold": 40.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "CB50%",
+        "age_days": 7.0,
+        "gold": 37.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "CB50%",
+        "age_days": 28.0,
+        "gold": 39.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "CC25%",
+        "age_days": 7.0,
+        "gold": 30.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "CC25%",
+        "age_days": 28.0,
+        "gold": 41.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "CC35%",
+        "age_days": 7.0,
+        "gold": 31.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "CC35%",
+        "age_days": 28.0,
+        "gold": 38.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "CC50%",
+        "age_days": 7.0,
+        "gold": 35.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "CC50%",
+        "age_days": 28.0,
+        "gold": 40.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      }
+    ],
+    "CBM0140": [
+      {
+        "mixture_original_id": "HP-8-19",
+        "age_days": 28.0,
+        "gold": 20.4,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "HP-8-22",
+        "age_days": 28.0,
+        "gold": 13.6,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "HP-8-27",
+        "age_days": 28.0,
+        "gold": 9.9,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "HP-4-19",
+        "age_days": 28.0,
+        "gold": 22.1,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "HP-4-22",
+        "age_days": 28.0,
+        "gold": 15.8,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "HP-4-27",
+        "age_days": 28.0,
+        "gold": 9.1,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "HP-38-19",
+        "age_days": 28.0,
+        "gold": 19.3,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "HP-38-22",
+        "age_days": 28.0,
+        "gold": 14.2,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "HP-38-27",
+        "age_days": 28.0,
+        "gold": 9.8,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "HP-12-19",
+        "age_days": 28.0,
+        "gold": 18.4,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "HP-12-22",
+        "age_days": 28.0,
+        "gold": 11.5,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "HP-12-27",
+        "age_days": 28.0,
+        "gold": 6.8,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "LP-4-19",
+        "age_days": 28.0,
+        "gold": 17.6,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "LP-4-22",
+        "age_days": 28.0,
+        "gold": 13.1,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "LP-4-27",
+        "age_days": 28.0,
+        "gold": 7.7,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "LP-38-19",
+        "age_days": 28.0,
+        "gold": 16.9,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "LP-38-22",
+        "age_days": 28.0,
+        "gold": 12.1,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "LP-38-27",
+        "age_days": 28.0,
+        "gold": 6.9,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      }
+    ],
+    "CBM0148": [
+      {
+        "mixture_original_id": "BL-h",
+        "age_days": 0.25,
+        "gold": 5.0,
+        "pred": 5.0,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BL-h",
+        "age_days": 1.0,
+        "gold": 24.1,
+        "pred": 24.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BL-h",
+        "age_days": 7.0,
+        "gold": 33.1,
+        "pred": 33.1,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BL-h",
+        "age_days": 28.0,
+        "gold": 34.4,
+        "pred": 34.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BL-h",
+        "age_days": 7.0,
+        "gold": 28.3,
+        "pred": 28.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BL-h",
+        "age_days": 28.0,
+        "gold": 27.6,
+        "pred": 27.6,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BQ-h",
+        "age_days": 0.25,
+        "gold": 6.8,
+        "pred": 6.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BQ-h",
+        "age_days": 1.0,
+        "gold": 22.8,
+        "pred": 22.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BQ-h",
+        "age_days": 7.0,
+        "gold": 30.5,
+        "pred": 30.5,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BQ-h",
+        "age_days": 28.0,
+        "gold": 30.8,
+        "pred": 30.8,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BQ-h",
+        "age_days": 7.0,
+        "gold": 20.7,
+        "pred": 20.7,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BQ-h",
+        "age_days": 28.0,
+        "gold": 22.4,
+        "pred": 22.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "BL-l",
+        "age_days": 0.25,
+        "gold": 5.9,
+        "pred": 5.9,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "BL-l",
+        "age_days": 1.0,
+        "gold": 23.4,
+        "pred": 23.4,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "BL-l",
+        "age_days": 7.0,
+        "gold": 32.9,
+        "pred": 32.9,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "BL-l",
+        "age_days": 28.0,
+        "gold": 33.7,
+        "pred": 33.7,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "BL-l",
+        "age_days": 7.0,
+        "gold": 28.0,
+        "pred": 28.0,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "BL-l",
+        "age_days": 28.0,
+        "gold": 30.2,
+        "pred": 30.2,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "BQ-l",
+        "age_days": 0.25,
+        "gold": 10.0,
+        "pred": 10.0,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "BQ-l",
+        "age_days": 1.0,
+        "gold": 22.5,
+        "pred": 22.5,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "BQ-l",
+        "age_days": 7.0,
+        "gold": 28.9,
+        "pred": 28.9,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "BQ-l",
+        "age_days": 28.0,
+        "gold": 29.5,
+        "pred": 29.5,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "BQ-l",
+        "age_days": 7.0,
+        "gold": 24.8,
+        "pred": 24.8,
+        "error": 0,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "BQ-l",
+        "age_days": 28.0,
+        "gold": 22.2,
+        "pred": 22.2,
+        "error": 0,
+        "match": "soft"
+      }
+    ],
+    "CBM0177": [
+      {
+        "mixture_original_id": "J",
+        "age_days": 1.0,
+        "gold": 7.77,
+        "pred": 7.77,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "J",
+        "age_days": 3.0,
+        "gold": 28.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "J",
+        "age_days": 7.0,
+        "gold": 35.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "J",
+        "age_days": 28.0,
+        "gold": 52.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "P5",
+        "age_days": 1.0,
+        "gold": 11.32,
+        "pred": 11.32,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "P5",
+        "age_days": 3.0,
+        "gold": 30.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "P5",
+        "age_days": 7.0,
+        "gold": 40.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "P5",
+        "age_days": 28.0,
+        "gold": 49.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "P10",
+        "age_days": 1.0,
+        "gold": 11.4,
+        "pred": 11.3,
+        "error": 0.1,
+        "match": "soft"
+      },
+      {
+        "mixture_original_id": "P10",
+        "age_days": 3.0,
+        "gold": 29.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "P10",
+        "age_days": 7.0,
+        "gold": 38.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "P10",
+        "age_days": 28.0,
+        "gold": 47.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "P5K10",
+        "age_days": 1.0,
+        "gold": 12.4,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "P5K10",
+        "age_days": 3.0,
+        "gold": 35.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "P5K10",
+        "age_days": 7.0,
+        "gold": 48.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "P5K10",
+        "age_days": 28.0,
+        "gold": 60.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "P10K10",
+        "age_days": 1.0,
+        "gold": 13.1,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "P10K10",
+        "age_days": 3.0,
+        "gold": 36.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "P10K10",
+        "age_days": 7.0,
+        "gold": 50.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "P10K10",
+        "age_days": 28.0,
+        "gold": 56.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      }
+    ],
+    "CBM0192": [
+      {
+        "mixture_original_id": "OPC",
+        "age_days": 1.0,
+        "gold": 63.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "OPC",
+        "age_days": 3.0,
+        "gold": 79.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "OPC",
+        "age_days": 7.0,
+        "gold": 86.5,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "OPC",
+        "age_days": 28.0,
+        "gold": 91.4,
+        "pred": 91.4,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "POFA20",
+        "age_days": 1.0,
+        "gold": 45.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "POFA20",
+        "age_days": 3.0,
+        "gold": 74.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "POFA20",
+        "age_days": 7.0,
+        "gold": 87.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "POFA20",
+        "age_days": 28.0,
+        "gold": 98.3,
+        "pred": 98.3,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "POFA40",
+        "age_days": 1.0,
+        "gold": 36.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "POFA40",
+        "age_days": 3.0,
+        "gold": 67.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "POFA40",
+        "age_days": 7.0,
+        "gold": 84.5,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "POFA40",
+        "age_days": 28.0,
+        "gold": 104.2,
+        "pred": 104.2,
+        "error": 0.0,
+        "match": "strict"
+      },
+      {
+        "mixture_original_id": "POFA60",
+        "age_days": 1.0,
+        "gold": 26.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "POFA60",
+        "age_days": 3.0,
+        "gold": 50.5,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "POFA60",
+        "age_days": 7.0,
+        "gold": 79.0,
+        "pred": null,
+        "error": null,
+        "match": "miss"
+      },
+      {
+        "mixture_original_id": "POFA60",
+        "age_days": 28.0,
+        "gold": 98.1,
+        "pred": 98.1,
+        "error": 0.0,
+        "match": "strict"
+      }
+    ]
+  }
+}

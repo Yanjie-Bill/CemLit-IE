@@ -1,0 +1,147 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["paper_id", "mixtures", "results", "conditions", "evidence", "unresolved_items"],
+  "properties": {
+    "paper_id": {"type": "string"},
+    "mixtures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["mixture_id", "mixture_original_id", "description", "components"],
+        "properties": {
+          "mixture_id": {"type": "string"},
+          "mixture_original_id": {"type": ["string", "null"]},
+          "description": {"type": ["string", "null"]},
+          "components": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "component_original", "component_standard", "category", "role_in_mix",
+                "amount", "unit", "basis", "replacement_target", "replacement_pct",
+                "is_derived", "derivation", "evidence_ids"
+              ],
+              "properties": {
+                "component_original": {"type": "string"},
+                "component_standard": {"type": ["string", "null"]},
+                "category": {
+                  "type": "string",
+                  "enum": ["binder", "aggregate", "liquid", "admixture", "fiber", "nanomaterial", "activator", "fresh_property", "other"]
+                },
+                "role_in_mix": {"type": ["string", "null"]},
+                "amount": {"type": ["number", "null"]},
+                "unit": {"type": ["string", "null"]},
+                "basis": {
+                  "type": ["string", "null"],
+                  "enum": ["per_m3_concrete", "binder_mass", "cement_mass", "solution_mass", "aggregate_mass", "mass_ratio_to_cement", "water_binder_ratio", "water_cement_ratio", "volume_fraction", "reported_value", "unknown", null]
+                },
+                "replacement_target": {"type": ["string", "null"]},
+                "replacement_pct": {"type": ["number", "null"]},
+                "is_derived": {"type": "boolean"},
+                "derivation": {"type": ["string", "null"]},
+                "evidence_ids": {"type": "array", "items": {"type": "string"}}
+              }
+            }
+          }
+        }
+      }
+    },
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "result_id", "mixture_id", "mixture_original_id", "property", "age_days",
+          "age_text_original", "value", "unit", "unit_original", "specimen_type",
+          "condition_ids", "value_status", "is_derived", "is_approximate",
+          "estimated_error_mpa", "evidence_ids"
+        ],
+        "properties": {
+          "result_id": {"type": "string"},
+          "mixture_id": {"type": "string"},
+          "mixture_original_id": {"type": ["string", "null"]},
+          "property": {"type": "string", "enum": ["compressive_strength"]},
+          "age_days": {"type": ["number", "null"]},
+          "age_text_original": {"type": ["string", "null"]},
+          "value": {"type": ["number", "null"]},
+          "unit": {"type": ["string", "null"]},
+          "unit_original": {"type": ["string", "null"]},
+          "specimen_type": {"type": ["string", "null"]},
+          "condition_ids": {"type": "array", "items": {"type": "string"}},
+          "value_status": {
+            "type": "string",
+            "enum": ["exact_table_value", "explicit_text_value", "approximate_figure_value", "derived_value", "ambiguous"]
+          },
+          "is_derived": {"type": "boolean"},
+          "is_approximate": {"type": "boolean"},
+          "estimated_error_mpa": {"type": ["number", "null"]},
+          "evidence_ids": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "conditions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "condition_id", "condition_type", "applies_to", "temperature_c",
+          "temperature_tolerance_c", "rh_pct", "curing_method", "demould_time_days",
+          "test_age_days", "test_method", "test_standard", "specimen_geometry",
+          "replicate_count", "is_inferred", "evidence_ids"
+        ],
+        "properties": {
+          "condition_id": {"type": "string"},
+          "condition_type": {"type": "string", "enum": ["curing", "testing", "exposure"]},
+          "applies_to": {"type": "array", "items": {"type": "string"}},
+          "temperature_c": {"type": ["number", "null"]},
+          "temperature_tolerance_c": {"type": ["number", "null"]},
+          "rh_pct": {"type": ["number", "null"]},
+          "curing_method": {"type": ["string", "null"]},
+          "demould_time_days": {"type": ["number", "null"]},
+          "test_age_days": {"type": "array", "items": {"type": "number"}},
+          "test_method": {"type": ["string", "null"]},
+          "test_standard": {"type": ["string", "null"]},
+          "specimen_geometry": {"type": ["string", "null"]},
+          "replicate_count": {"type": ["integer", "null"]},
+          "is_inferred": {"type": "boolean"},
+          "evidence_ids": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["evidence_id", "source_modality", "page", "source_location", "evidence_text"],
+        "properties": {
+          "evidence_id": {"type": "string"},
+          "source_modality": {"type": "string", "enum": ["table", "text", "figure", "table_text", "figure_text"]},
+          "page": {"type": "integer"},
+          "source_location": {"type": "string"},
+          "evidence_text": {"type": "string"}
+        }
+      }
+    },
+    "unresolved_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["target_type", "target_id", "reason_code", "question", "priority"],
+        "properties": {
+          "target_type": {"type": "string"},
+          "target_id": {"type": ["string", "null"]},
+          "reason_code": {"type": "string"},
+          "question": {"type": "string"},
+          "priority": {"type": "string", "enum": ["high", "medium", "low"]}
+        }
+      }
+    }
+  }
+}

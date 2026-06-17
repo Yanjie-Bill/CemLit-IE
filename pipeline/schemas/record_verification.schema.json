@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["record_id", "verdict", "field_checks", "confidence", "review_reasons"],
+  "properties": {
+    "record_id": {"type": "string"},
+    "verdict": {
+      "type": "string",
+      "enum": ["supported", "partially_supported", "contradicted", "insufficient_evidence"]
+    },
+    "field_checks": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mixture_id", "property", "age_days", "value", "unit", "amount_basis"],
+      "properties": {
+        "mixture_id": {"type": "string", "enum": ["supported", "unsupported", "not_applicable"]},
+        "property": {"type": "string", "enum": ["supported", "unsupported", "not_applicable"]},
+        "age_days": {"type": "string", "enum": ["supported", "unsupported", "not_applicable"]},
+        "value": {"type": "string", "enum": ["supported", "unsupported", "not_applicable"]},
+        "unit": {"type": "string", "enum": ["supported", "unsupported", "not_applicable"]},
+        "amount_basis": {"type": "string", "enum": ["supported", "unsupported", "not_applicable"]}
+      }
+    },
+    "confidence": {"type": "number"},
+    "review_reasons": {"type": "array", "items": {"type": "string"}}
+  }
+}

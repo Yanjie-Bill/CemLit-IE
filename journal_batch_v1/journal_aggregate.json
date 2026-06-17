@@ -1,0 +1,92 @@
+[
+  {
+    "journal": "cbm",
+    "papers": 30,
+    "ok": 30,
+    "results": 279,
+    "validation_issues": 178,
+    "cost_usd": 2.791,
+    "avg_lat_s": 32.1,
+    "avg_tokens": 17402
+  },
+  {
+    "journal": "ccc",
+    "papers": 30,
+    "ok": 30,
+    "results": 324,
+    "validation_issues": 258,
+    "cost_usd": 2.773,
+    "avg_lat_s": 64.6,
+    "avg_tokens": 17555
+  },
+  {
+    "journal": "ccr",
+    "papers": 30,
+    "ok": 30,
+    "results": 41,
+    "validation_issues": 74,
+    "cost_usd": 1.821,
+    "avg_lat_s": 27.4,
+    "avg_tokens": 14115
+  },
+  {
+    "journal": "es",
+    "papers": 30,
+    "ok": 30,
+    "results": 92,
+    "validation_issues": 105,
+    "cost_usd": 1.663,
+    "avg_lat_s": 57.7,
+    "avg_tokens": 13842
+  },
+  {
+    "journal": "jbe",
+    "papers": 30,
+    "ok": 30,
+    "results": 233,
+    "validation_issues": 257,
+    "cost_usd": 2.634,
+    "avg_lat_s": 73.9,
+    "avg_tokens": 16815
+  },
+  {
+    "journal": "jcp",
+    "papers": 30,
+    "ok": 30,
+    "results": 344,
+    "validation_issues": 203,
+    "cost_usd": 2.415,
+    "avg_lat_s": 66.2,
+    "avg_tokens": 16259
+  },
+  {
+    "journal": "jmce",
+    "papers": 30,
+    "ok": 30,
+    "results": 109,
+    "validation_issues": 132,
+    "cost_usd": 1.897,
+    "avg_lat_s": 58.2,
+    "avg_tokens": 14373
+  },
+  {
+    "journal": "mcr",
+    "papers": 30,
+    "ok": 30,
+    "results": 256,
+    "validation_issues": 283,
+    "cost_usd": 2.543,
+    "avg_lat_s": 69.7,
+    "avg_tokens": 17040
+  },
+  {
+    "journal": "md",
+    "papers": 30,
+    "ok": 30,
+    "results": 71,
+    "validation_issues": 208,
+    "cost_usd": 1.655,
+    "avg_lat_s": 53.8,
+    "avg_tokens": 13443
+  }
+]

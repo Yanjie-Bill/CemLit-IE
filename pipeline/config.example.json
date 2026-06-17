@@ -1,0 +1,21 @@
+{
+  "provider": "litellm_chat",
+  "model": "gpt-5.4",
+  "vision_model": "gpt-5.4",
+  "verifier_model": "gpt-5.4",
+  "max_candidate_pages": 8,
+  "neighbor_pages": 1,
+  "render_dpi": 160,
+  "send_page_images": false,
+  "max_tables_per_packet": 4,
+  "max_text_chars": 30000,
+  "max_concurrency": 2,
+  "max_retries": 2,
+  "request_timeout_seconds": 300,
+  "strength_min_mpa": 0.1,
+  "strength_max_mpa": 300,
+  "auto_accept_confidence": 0.95,
+  "review_confidence": 0.85,
+  "prompt_version": "cemlit-extractor-v1",
+  "schema_version": "cemlit-production-v1"
+}
